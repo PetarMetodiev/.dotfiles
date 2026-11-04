@@ -12,7 +12,7 @@ map("n", "<Up>", ":<C-U><Up>", { noremap = true, desc = "Retype last command" })
 -- Insert empty space in normal mode
 map({ "n", "v" }, "<BS>", ":", { noremap = true })
 
--- -- Going to the first character of the line is ofter times more needed
+-- -- Going to the first character of the line is often times more needed
 -- -- 0 is easier to press than Shift+6
 map({ "n", "v" }, "^", "0", { noremap = true, silent = true, desc = "Move to beginning text on the line" })
 map({ "n", "v" }, "0", "^", { noremap = true, silent = true, desc = "Move to the beginning of the line" })

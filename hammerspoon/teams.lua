@@ -22,12 +22,12 @@ function teams.setup(super_key)
 		sendTeamsShortcut(9)
 	end)
 
-	hs.hotkey.bind(super_key, 4, function() -- H: leave call
-		sendTeamsShortcut(4)
+	hs.hotkey.bind(super_key, 37, function() -- L: leave call
+		sendTeamsShortcut(37)
 	end)
 
-	hs.hotkey.bind(super_key, 40, function() -- K: raise/lower hand
-		sendTeamsShortcut(40)
+	hs.hotkey.bind(super_key, 16, function() -- Y: raise/lower hand
+		sendTeamsShortcut(16)
 	end)
 end
 

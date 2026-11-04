@@ -110,7 +110,7 @@ opt.fillchars.eob = " "
 -- Treat dash separated words as a word text object
 -- opt.iskeyword:append("-")
 
--- Always show tabs. May be overriden by a tabline plugin
+-- Always show tabs. May be overridden by a tabline plugin
 opt.showtabline = 2
 
 -- Disable folding
